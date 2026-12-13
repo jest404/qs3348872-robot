@@ -11,6 +11,9 @@ After Start, it waits 5 seconds, then drives forward at 0.3 power for 1 second.
 Confirm the motor directions and test at low power with the robot safely raised
 before running it on the field.
 
+The `TeleOp: Tank Drive` OpMode uses the same motors: the left stick on gamepad 1
+controls forward/backward movement and steering. The right stick is unused.
+
 ## Creating your own OpModes
 
 The easiest way to create your own OpMode is to copy a Sample OpMode and make it your own.
