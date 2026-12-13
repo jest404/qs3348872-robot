@@ -6,6 +6,11 @@ This module, TeamCode, is the place where you will write/paste the code for your
 robot controller App. This module is currently empty (a clean slate) but the
 process for adding OpModes is straightforward.
 
+The `Auto: Wait and Drive Forward` autonomous OpMode uses `MOTOR_L` and `MOTOR_R`.
+After Start, it waits 5 seconds, then drives forward at 0.3 power for 1 second.
+Confirm the motor directions and test at low power with the robot safely raised
+before running it on the field.
+
 ## Creating your own OpModes
 
 The easiest way to create your own OpMode is to copy a Sample OpMode and make it your own.
